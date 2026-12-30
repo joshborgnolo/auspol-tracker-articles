@@ -507,6 +507,7 @@ c9a458d3874002d4e7e68e33dd57329a6c4489b6 JWS_Australian_2010-08-19_page-9.pdf
 ae8ce4c9da2f66acb0bd8e5e1f3e62bfac498971 McCrindle_WeekendAustralian_2010-06-26_page-1.pdf
 261ec17b93ac84d252f12a266ebf99d1765099a6 McNair-Anderson_SMH_1973-12-21_page-10.pdf
 d90aab914072efb5a87182beb90fce9e8d8c075f McNair-Anderson_SMH_1975-12-06_page-5.pdf
+8cb85c7c9c05a2cec0ecde355232a4538737d689 McNair-Anderson_SMH_1977-12-03_page-5.pdf
 54d1f9737d187f1630d703062e233306aacc1928 McNair-Anderson_SMH_1980-05-22_page-9.pdf
 8d54c375e0d35247c9c376576baf4f7c7d03d064 McNair-Anderson_SMH_1983-02-11_page-11.pdf
 85e9c60dce45ddfc36f02ae71838021f52503187 McNair-Anderson_SMH_1983-03-03_page-10.pdf
