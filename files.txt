@@ -147,8 +147,11 @@ e8e5895e5c2145beaf3b6ac5e69ae6e5a4c528cd ACNielsen_SMH_2010-06-07_page-1.pdf
 6c8e5fb1f1388f382b20d584284d6a031ca45ea0 AGB-McNair_AFR_1994-12-05_page-3.pdf
 81ede2d0ad7c23d5259c169a3c477044d83d7c21 AGB-McNair_Age_1992-02-26_page-1.pdf
 69ad9c436e98fa28d800aa5be0b50e81a3c24b8f AGB-McNair_Age_1992-04-07_page-6.pdf
+9976a22d174389e86581f39755daeba476e2deb1 AGB-McNair_Age_1992-05-06_page-5.pdf
 6e0383baf2211ca02f4b1f6c50e8815135611837 AGB-McNair_Age_1992-06-29_page-3.pdf
 5d7ab1603dbd88e77743c53bf715c44b9583aa13 AGB-McNair_Age_1992-07-27_page-3.pdf
+0344d48d1af92d9325f4d580235258c8ddb451a3 AGB-McNair_Age_1992-09-21_page-3.pdf
+f052fe2c71fb2518fad3c9bbafc7ce9b84623748 AGB-McNair_Age_1992-11-02_page-17.pdf
 2f0037344ced150ae6d4ba6bbfc8ceb2fcc76c8a AGB-McNair_Age_1992-12-01_page-10.pdf
 09ed4a6ccc49d3cce58d3ae4be133ecb4199be2f AGB-McNair_Age_1992-12-14_page-1.pdf
 5e4c2f05811eada12aca49db2f3076fc1040b5ce AGB-McNair_Age_1993-02-01_page-4.pdf
