@@ -526,9 +526,15 @@ c9a458d3874002d4e7e68e33dd57329a6c4489b6 JWS_Australian_2010-08-19_page-9.pdf
 ae8ce4c9da2f66acb0bd8e5e1f3e62bfac498971 McCrindle_WeekendAustralian_2010-06-26_page-1.pdf
 1ec5cb71ae089ac24f4433e4b1d411b92e89fbeb McNair-Anderson_Age_1984-11-29_page-15.pdf
 261ec17b93ac84d252f12a266ebf99d1765099a6 McNair-Anderson_SMH_1973-12-21_page-10.pdf
+4eedf05e02b38073b221f6c26f1897936ab614db McNair-Anderson_SMH_1975-11-28_page-10.pdf
 d90aab914072efb5a87182beb90fce9e8d8c075f McNair-Anderson_SMH_1975-12-06_page-5.pdf
+4a2157a69ecddadf158c67287b6bf04e947d70c8 McNair-Anderson_SMH_1977-06-25_page-4.pdf
 8cb85c7c9c05a2cec0ecde355232a4538737d689 McNair-Anderson_SMH_1977-12-03_page-5.pdf
 7f9bce7991275bcae66c29fdcbf2bdd879964668 McNair-Anderson_SMH_1977-12-12_page-9.pdf
+019c412f921bf57ba0261972edc70d3c0c804ba7 McNair-Anderson_SMH_1979-04-21_page-2.pdf
+79f194fd613ab2bd285150192bc866953768e1ce McNair-Anderson_SMH_1979-08-18_page-1.pdf
+64b4af191b8dda877961ca8f252bba31a62d28af McNair-Anderson_SMH_1979-10-23_page-10.pdf
+65c896b9c1a18c6aa1f90cdeb9a16147711161fe McNair-Anderson_SMH_1980-05-21_page-3.pdf
 54d1f9737d187f1630d703062e233306aacc1928 McNair-Anderson_SMH_1980-05-22_page-9.pdf
 8d54c375e0d35247c9c376576baf4f7c7d03d064 McNair-Anderson_SMH_1983-02-11_page-11.pdf
 85e9c60dce45ddfc36f02ae71838021f52503187 McNair-Anderson_SMH_1983-03-03_page-10.pdf
@@ -545,6 +551,8 @@ a4dd713f29ba398c33039995a6c55d0bf2b0e23f McNair-Anderson_Sun-Herald_1974-08-18_p
 973a07e18e4a5cba155ed7c3de82dcb700bb743c McNair-Anderson_Sun-Herald_1975-02-23_page-1.pdf
 f219a9a033cb72bc7f443acca64be6230740c8ab McNair-Anderson_Sun-Herald_1975-03-16_page-2.pdf
 4ec797efb13e42366f18eb8263b4de564930e1f9 McNair-Anderson_Sun-Herald_1975-04-20_page-24.pdf
+06d84e217c51cbf6b1d765d95d9310e003c7bcb1 McNair-Anderson_Sun-Herald_1975-06-15_page-2.pdf
+839d2b51aa369a6be8bd678668aae4adda7f0005 McNair-Anderson_Sun-Herald_1975-07-20_page-2.pdf
 cc524ad684193178e5a48b38384797680d621ed3 McNair-Anderson_Sun-Herald_1975-08-17_page-15.pdf
 b73b7340ada00789075ad3667472cb2db04ff8c9 McNair-Anderson_Sun-Herald_1975-09-21_page-2.pdf
 69a8fc35eadde46cdebe0c72e04a31c072b55602 McNair-Anderson_Sun-Herald_1975-10-19_page-1.pdf
@@ -555,6 +563,8 @@ ba1c4b310450850b3741af21078bd0daa2fafdb3 McNair-Anderson_Sun-Herald_1976-08-22_p
 ec2ccba63a0bef08a9225186e5ac09334a07bcbf McNair-Anderson_Sun-Herald_1976-12-26_page-5.pdf
 df9fc9547167e1b56b01d2b5e16c29e7ec95a745 McNair-Anderson_Sun-Herald_1977-08-21_page-42.pdf
 236a4fc69e6a59eec08587212557fbf3657f433c McNair-Anderson_Sun-Herald_1977-11-20_page-7.pdf
+09ffb9e1eb5cf830d66bb12bcc2e3031a6713201 McNair-Anderson_Sun-Herald_1978-10-22_page-24.pdf
+86df21defb4366af2e423927895035c7f63b9061 McNair-Anderson_Sun-Herald_1980-07-20_page-5.pdf
 12d838bc39f479fd19e9a8fd0c1b59929c57eb03 McNair-Anderson_Sun-Herald_1980-09-21_page-2.pdf
 480342add4e44a1372899f98733c1b63a986983e McNair-Anderson_Sun-Herald_1980-10-12_page-2.pdf
 24629db3b578f1b1eb8397e00c8e1269f3ba9eca McNair-Anderson_Sun-Herald_1981-10-18_page-2.pdf
