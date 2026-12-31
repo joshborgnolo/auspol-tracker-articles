@@ -1307,6 +1307,8 @@ b37d1b5cb22f9e3ee568cade164fb4d684ad9ac3 Saulwick_Age_1973-06-16_page-1.pdf
 8ca3497de18eb319a05a563d5b2cce1ed538e96f Saulwick_Age_1974-09-28_page-1.pdf
 c6004d86e2aa0d0237a65400d6d16391bd89ec89 Saulwick_Age_1974-11-16_page-1.pdf
 0e7b2c17d5bc0b094f126a453c86dd4bf5956e71 Saulwick_Age_1974-12-16_page-1.pdf
+c98ab0fe31c4be56b26e186dffd050cba493077e Saulwick_Age_1975-07-05_page-1.pdf
+3ea5c7b5eba31f3ed36f3c68e88f42e2673ff53f Saulwick_Age_1975-07-05_page-10.pdf
 095efe14fc778debdcc4a28bf2e38488e0ab2389 Saulwick_Age_1975-09-06_page-1.pdf
 1c8018ad5174dcc044fbb5eac341f651293c71ac Saulwick_Age_1975-12-08_page-1.pdf
 e84294cc40f6d6ab4beb797336e06b4c1681c0ba Saulwick_Age_1975-12-09_page-5.pdf
@@ -1333,6 +1335,8 @@ e57d148b0336157cff3d13b9846375dedec99dbe Saulwick_Age_1982-09-11_page-1.pdf
 67eb4a69cf493fa82b2bcf1b71825a752cdb99dc Saulwick_Age_1984-11-23_page-1.pdf
 6c7cb4cff6be9ff3c5f9505946c3e64e6f3f8a28 Saulwick_Age_1984-11-23_page-15.pdf
 7c40fa1223d0ae6764a908961d13dc83ac411407 Saulwick_Age_1985-05-07_page-3.pdf
+b29b0deb6f71bd80b0d5af7c4589c3e281735c9e Saulwick_Age_1985-06-03_page-3.pdf
+7e1d5b436afb85773a69ea0f06f383176f068cdb Saulwick_Age_1985-07-08_page-3.pdf
 9c3cc7755393fd6ac71fcc3e64c7ca44fc29c478 Saulwick_Age_1985-08-06_page-1.pdf
 d0c052a14debc6d43285b30cbfb361669c56270e Saulwick_Age_1985-09-10_page-5.pdf
 a930bd5df40a208cc11a7f0ef77dd3e30b450bd4 Saulwick_Age_1985-10-07_page-5.pdf
@@ -1374,11 +1378,13 @@ bfd038e381a64bd7918e5bd2e345cb313561e23b Saulwick_SMH_1972-03-11_page-7.pdf
 9625ff3a4ab26cf27e8fb13ef74ceb171959f6d4 Saulwick_SMH_1973-09-22_page-1.pdf
 b2fb8fb5d6c67b87adae9e43ebfdcc72300a1815 Saulwick_SMH_1974-03-09_page-4.pdf
 0f40c9760285910c4399e1f8852c43b34db64d10 Saulwick_SMH_1974-05-16_page-1.pdf
+4f3a8cda1d75ec2de63355108dee4e6b8a81b911 Saulwick_SMH_1974-07-20_page-5.pdf
 518be1f7f8a096a63e2a8f7665cc1c0608d11bf5 Saulwick_SMH_1974-08-17_page-1.pdf
 79df303c144b3d100c69e8b571b47e95fe28eaf3 Saulwick_SMH_1974-10-19_page-1.pdf
 5ede394f7bb3989c1ce1a31375f73ba54f61792b Saulwick_SMH_1975-11-03_page-1.pdf
 1776e0c7d9fc15af07a7a2d93347330712d38ac2 Saulwick_SMH_1975-12-12_page-12.pdf
 4f26828b771b6e3cd205ead13cd48f032f1a069a Saulwick_SMH_1976-04-21_page-1.pdf
+697571c700dfd3018ec6591c0da08126f1ebe306 Saulwick_SMH_1976-07-08_page-2.pdf
 9f9ca1f2d33410191046afee3e1fb83e1e20679b Saulwick_SMH_1976-10-02_page-5.pdf
 9f68586a7bbfbff23ada7039dc27a18431256659 Saulwick_SMH_1977-07-09_page-1.pdf
 6432988259c8a483a8625a3a32f6d777ae9c83d2 Saulwick_SMH_1977-11-30_page-1.pdf
@@ -1390,6 +1396,7 @@ de7001c69b008c3f8fd0eb4eecc65bb05888c311 Saulwick_SMH_1979-10-02_page-1.pdf
 2633c38406c9bf72335fc6b3b41afb8cfdefad08 Saulwick_SMH_1980-04-28_page-1.pdf
 df6271e32f9b36bff540ba8858c1cdad8aa3b2de Saulwick_SMH_1980-04-28_page-8.pdf
 c27793064d35a9e44fa45177828326719c8604cf Saulwick_SMH_1980-10-07_page-1.pdf
+a4ee30a6b567a02a90a217241297c300bb2755ca Saulwick_SMH_1980-10-17_page-1.pdf
 d4d849cca1577f5785a07cde932f5ad0cd613778 Saulwick_SMH_1981-05-20_page-1.pdf
 388a448e4d492cb4841739b505812f2c11bdd279 Saulwick_SMH_1981-05-20_page-11.pdf
 0f725ed134ae62dee48d902f25f9a57fe62cc3bc Saulwick_SMH_1981-09-09_page-13.pdf
@@ -1403,6 +1410,7 @@ f633032f6f061daecf0e449d5ebecabb90a8bf68 Saulwick_SMH_1984-11-16_page-6.pdf
 457173281103098031eeb6827b93f2ba272f6edc Saulwick_SMH_1984-12-01_page-1.pdf
 a1735f2d4a5ef12a21a5dbc2f1a8f83725675379 Saulwick_SMH_1985-04-06_page-5.pdf
 db490d3a8deb874f4bdc1cb1090f0eb3558ecaac Saulwick_SMH_1985-05-07_page-4.pdf
+b4c4460371dcb1ac9832d78b22b20c2d55449716 Saulwick_SMH_1985-06-03_page-4.pdf
 3956fa586f3f474021ef1d9ca5ec710bad16114e Saulwick_SMH_1985-11-04_page-1.pdf
 efd7e376a6453b1eae382c64490adbdf5e0ced11 Saulwick_SMH_1985-12-16_page-3.pdf
 3bb4f84019c80378ea13831e129e61962c26eb28 Saulwick_SMH_1986-03-10_page-5.pdf
