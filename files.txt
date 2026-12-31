@@ -152,6 +152,7 @@ e8e5895e5c2145beaf3b6ac5e69ae6e5a4c528cd ACNielsen_SMH_2010-06-07_page-1.pdf
 5d7ab1603dbd88e77743c53bf715c44b9583aa13 AGB-McNair_Age_1992-07-27_page-3.pdf
 0344d48d1af92d9325f4d580235258c8ddb451a3 AGB-McNair_Age_1992-09-21_page-3.pdf
 f052fe2c71fb2518fad3c9bbafc7ce9b84623748 AGB-McNair_Age_1992-11-02_page-17.pdf
+02227ef98e32d3396656d75b2a16e88bb0d17ebe AGB-McNair_Age_1992-11-16_page-3.pdf
 2f0037344ced150ae6d4ba6bbfc8ceb2fcc76c8a AGB-McNair_Age_1992-12-01_page-10.pdf
 09ed4a6ccc49d3cce58d3ae4be133ecb4199be2f AGB-McNair_Age_1992-12-14_page-1.pdf
 5e4c2f05811eada12aca49db2f3076fc1040b5ce AGB-McNair_Age_1993-02-01_page-4.pdf
@@ -566,6 +567,7 @@ f219c5f81c3e59733c5dda12477f8155b07b5f00 McNair-Anderson_Sun-Herald_1985-05-19_p
 3476d4bb2c8bb46aa9c7c4ebcbab83f4e5bf3966 McNair-Anderson_Sun-Herald_1985-07-21_page-2.pdf
 bfcfe08782eab941694123d3ec69152d19b9a7f7 McNair-Anderson_Sun-Herald_1985-08-18_page-2.pdf
 311ef79078d409facc4ef46405ef36d6d91a20af McNair-Anderson_Sun-Herald_1985-09-22_page-3.pdf
+0a999e0d885ddc17e2b44bb7f90a3d1b71277901 McNair-Anderson_Sun-Herald_1985-11-17_page-22.pdf
 b9d5129a7dbd9967ca45e46673493e2876aff845 McNairAnderson_CanberraTimes_1980-10-18_page-18.pdf
 235641a83dcffb6a389f2bfc1212c133b575cafb Morgan_1975_method-review.pdf
 e8d8af374095216e8daa1232dca4c3cdf00f1052 Morgan_AAP_1995-09-16_page-none.pdf
@@ -1271,6 +1273,7 @@ fd77ee5f3b63e3e180ba5c4c4074b04188ae72c1 Saulwick_AgePoll_1980-10-17_page-4-samp
 118082383ae6fb8a8e8492414b0af40ab35183e6 Saulwick_Age_1974-05-04_page-1.pdf
 8ca3497de18eb319a05a563d5b2cce1ed538e96f Saulwick_Age_1974-09-28_page-1.pdf
 c6004d86e2aa0d0237a65400d6d16391bd89ec89 Saulwick_Age_1974-11-16_page-1.pdf
+0e7b2c17d5bc0b094f126a453c86dd4bf5956e71 Saulwick_Age_1974-12-16_page-1.pdf
 095efe14fc778debdcc4a28bf2e38488e0ab2389 Saulwick_Age_1975-09-06_page-1.pdf
 1c8018ad5174dcc044fbb5eac341f651293c71ac Saulwick_Age_1975-12-08_page-1.pdf
 e84294cc40f6d6ab4beb797336e06b4c1681c0ba Saulwick_Age_1975-12-09_page-5.pdf
@@ -1285,13 +1288,16 @@ e1fd670ab1c138061faa0b673224913616d4e616 Saulwick_Age_1981-05-20_page-1.pdf
 8c373d0918e4b68924cb908749cc71bcffaa64ed Saulwick_Age_1981-09-09_page-1.pdf
 e57d148b0336157cff3d13b9846375dedec99dbe Saulwick_Age_1982-09-11_page-1.pdf
 15b8588345ad80b7f4879425d663a7a9366f4548 Saulwick_Age_1984-08-11_page-1.pdf
+5ea07da784ca4f7ab808689358a93f891c3f8abf Saulwick_Age_1984-10-06_page-5.pdf
 3f2e0c383e1548a1d58e3f118a7c9b77127752d4 Saulwick_Age_1984-11-17_page-3.pdf
 67eb4a69cf493fa82b2bcf1b71825a752cdb99dc Saulwick_Age_1984-11-23_page-1.pdf
 9c3cc7755393fd6ac71fcc3e64c7ca44fc29c478 Saulwick_Age_1985-08-06_page-1.pdf
+d0c052a14debc6d43285b30cbfb361669c56270e Saulwick_Age_1985-09-10_page-5.pdf
 a930bd5df40a208cc11a7f0ef77dd3e30b450bd4 Saulwick_Age_1985-10-07_page-5.pdf
 0e7d1482cea5d260707b45e5157f75681f80c8fa Saulwick_Age_1985-11-05_page-1.pdf
 54fbacac81cb2a04b4c63ce502741a5f830f0605 Saulwick_Age_1986-05-05_page-6.pdf
 4c078debe9ee7c2306bc6b97c12e2e3000a970de Saulwick_Age_1986-08-02_page-3.pdf
+ae452a3a28b928febfad74adee5f1fb57f0d57eb Saulwick_Age_1986-09-06_page-3.pdf
 14f01426f884c1595bb8e8b05d515c14bd2a7345 Saulwick_Age_1986-10-04_page-3.pdf
 77e4420b6ba78568f7c93f4403d21441adb9e5f6 Saulwick_Age_1986-11-01_page-4.pdf
 0aa753b357faff216ce603363c7850c77aee1898 Saulwick_Age_1986-12-06_page-1.pdf
@@ -1318,6 +1324,7 @@ daa4c271b7957f18f5fce665a814d1eed4a9f972 Saulwick_Age_1993-10-04_page-5.pdf
 2b2bc988063da1b0f145ee860bd168817de5e1b6 Saulwick_Age_1994-05-02_page-6.pdf
 cdafffa665a66700995a6f6d486f2219ccf093ac Saulwick_Age_1994-07-04_page-1.pdf
 d7fa426934e51608f82c1168a45716e276f87af3 Saulwick_Age_1994-09-02_page-1.pdf
+0c70a31694ca7795683b5ec8d7ac5b4e9f1943c2 Saulwick_Age_1994-10-29_page-3.pdf
 9625ff3a4ab26cf27e8fb13ef74ceb171959f6d4 Saulwick_SMH_1973-09-22_page-1.pdf
 b2fb8fb5d6c67b87adae9e43ebfdcc72300a1815 Saulwick_SMH_1974-03-09_page-4.pdf
 0f40c9760285910c4399e1f8852c43b34db64d10 Saulwick_SMH_1974-05-16_page-1.pdf
@@ -1334,11 +1341,14 @@ ae5906690fdace2c3a599edb4543c40a76ad0cea Saulwick_SMH_1978-12-02_page-1.pdf
 de7001c69b008c3f8fd0eb4eecc65bb05888c311 Saulwick_SMH_1979-10-02_page-1.pdf
 c27793064d35a9e44fa45177828326719c8604cf Saulwick_SMH_1980-10-07_page-1.pdf
 d4d849cca1577f5785a07cde932f5ad0cd613778 Saulwick_SMH_1981-05-20_page-1.pdf
+8e4f3a1f141115019fe9555ce2a83c5736f524a0 Saulwick_SMH_1981-12-09_page-1.pdf
 c9e6c5b6c23e79f5ccb46e754db0397833ec802d Saulwick_SMH_1982-05-14_page-1.pdf
+138f2b57d018cabe4494c40833f6f9d3fceda652 Saulwick_SMH_1984-10-06_page-6.pdf
 c90d3663fe4dac20b19e99a05ef9d725270345c9 Saulwick_SMH_1984-11-13_page-6.pdf
 f633032f6f061daecf0e449d5ebecabb90a8bf68 Saulwick_SMH_1984-11-16_page-6.pdf
 457173281103098031eeb6827b93f2ba272f6edc Saulwick_SMH_1984-12-01_page-1.pdf
 a1735f2d4a5ef12a21a5dbc2f1a8f83725675379 Saulwick_SMH_1985-04-06_page-5.pdf
+3956fa586f3f474021ef1d9ca5ec710bad16114e Saulwick_SMH_1985-11-04_page-1.pdf
 7a30b5f98f7027a0fb80e0860f9725745799f786 Saulwick_SMH_1986-04-07_page-1.pdf
 2c7100f75757ab63551bc7199ab3d77b796a8031 Saulwick_SMH_1987-03-07_page-2.pdf
 03d690c8521a6d00833773c7f69562252873b8fe Saulwick_SMH_1987-04-04_page-2.pdf
