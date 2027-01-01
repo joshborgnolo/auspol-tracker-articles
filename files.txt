@@ -464,7 +464,7 @@ c795808ae58390d468f2624a5dd8e4655b3c946a APOP-Gallup-nla.obj-1874714862.pdf
 a9027bf40e4b915735c1618414a519fab309efc9 APOP-Gallup-nla.obj-1923509119.pdf
 1f13c384ae750e5ee6a01e5c8d55cbb8f57f3781 APOP-Gallup-nla.obj-1923534194.pdf
 2a601eeb1f1aed5b5fa87b9e4c2dfb9b452d3b9c APOP-Gallup-sun-herald-1958-10-19.pdf
-4c9a7aee6a1d1187ca602f26f7d36eb075d8bf36 APOP-Gallup-sun-herald-1958-11-09.pdf
+bf67258a5fe93c2a3a4ee035b78d2aed4333f607 APOP-Gallup-sun-herald-1958-11-09.pdf
 69d1e871480daf49f352a9a913eaf0c13911e86b APOP-Gallup-sun-herald-1961-10-22.pdf
 dc51092995297f27b21a6f5d0b2ec1703275d1dd APOP-Gallup-sun-herald-1961-11-26.pdf
 53bdcd2c97342b26dce2fbcb3fe0f4e6da9637d7 APOP-Gallup-sun-herald-1962-03-11.pdf
