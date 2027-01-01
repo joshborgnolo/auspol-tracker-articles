@@ -512,6 +512,7 @@ b6eeb4cc04f085606ef92c1be18047c922f4f1e9 Gallup_Sun-Herald_1954-11-14_page-12.pd
 d9e8ad32e340575fc7b4001767819ca24ade93c6 Gallup_Sun-Herald_1955-01-16_page-19.pdf
 ff0ecde55365836b7371ae53ad8eed9a0ee639be Gallup_Sun-Herald_1955-03-20_page-25.pdf
 980c507134c0be63fe3ff23405d69f6f0eaf8bd7 Gallup_Sun-Herald_1958-08-31_page-13.pdf
+4291a79a74c6dfa741d0a4418807b95a0b8a9f0b Gallup_Sun-Herald_1962-07-08_page-16.pdf
 376b8445464b86c6aeeae7228626e08accb63a2b Gallup_SunNewsPictorial_1954-01-11.pdf
 8be359d2bfaa89db7f2e997f09e37f9dcb43c3a6 Gallup_Sun_1949-12-09.pdf
 24c2ac2a6de4911363195d9a031e68c2ad9edff0 Gallup_WestAustralian_1943-08-14.pdf
